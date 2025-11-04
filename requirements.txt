@@ -1,0 +1,14 @@
+wolframalpha
+pyttsx3
+SpeechRecognition
+wikipedia
+winshell
+pyjokes
+feedparser
+requests
+playsound==1.2.2
+twilio
+clint
+beautifulsoup4
+pywin32
+Pyaudio

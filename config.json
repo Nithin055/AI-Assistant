@@ -1,0 +1,13 @@
+{
+    "assistant_name": "AI Assistant",
+    "user_name": "Nithin T",
+    "wolframalpha_api_id": "YOUR_WOLFRAMALPHA_API_ID",
+    "gmail_email": "YOUR_EMAIL@gmail.com",
+    "gmail_password": "YOUR_GMAIL_PASSWORD",
+    "news_api_key": "YOUR_NEWS_API_KEY",
+    "music_directory": "C:\\Users\\YourUser\\Music",
+    "chrome_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "bluestacks_path": "C:\\ProgramData\\BlueStacks\\Client\\Bluestacks.exe",
+    "power_up_sound": "power up.mp3",
+    "startup_sound": "Jarvis.mp3"
+}
